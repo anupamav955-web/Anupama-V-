@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anupama V Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .profile-container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            max-width: 750px;
+            width: 100%;
+            padding: 50px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            font-size: 48px;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.4);
+            border: 3px solid rgba(255, 255, 255, 0.2);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 2.2em;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            color: #a0a0d0;
+            font-size: 1em;
+            font-style: italic;
+        }
+
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #667eea, #764ba2, transparent);
+            margin: 30px 0;
+            border: none;
+        }
+
+        .info-section {
+            padding: 0 10px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 18px 22px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        .info-item:hover {
+            transform: translateX(8px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .info-icon {
+            font-size: 24px;
+            margin-right: 15px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .info-text {
+            color: #d0d0e8;
+            font-size: 1.05em;
+            line-height: 1.6;
+        }
+
+        .info-text strong {
+            color: #ffffff;
+        }
+
+        .skills-badges {
+            display: inline-flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 14px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-section {
+            margin-top: 35px;
+            text-align: center;
+            padding: 25px;
+            background: rgba(102, 126, 234, 0.1);
+            border-radius: 15px;
+            border: 1px solid rgba(102, 126, 234, 0.2);
+        }
+
+        .contact-section h2 {
+            color: #ffffff;
+            font-size: 1.4em;
+            margin-bottom: 20px;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .contact-card {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 20px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .contact-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .contact-card span {
+            color: #d0d0e8;
+            font-size: 1em;
+        }
+
+        .contact-card .contact-icon {
+            font-size: 22px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #6060a0;
+            font-size: 0.85em;
+        }
+
+        @media (max-width: 600px) {
+            .profile-container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .contact-details {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .info-item {
+                padding: 14px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+
+        <!-- Profile Header -->
+        <div class="profile-header">
+            <div class="avatar">AV</div>
+            <h1>Anupama V Profile</h1>
+            <p class="tagline">Aspiring Data Analyst &amp; Programmer</p>
+        </div>
+
+        <hr class="divider">
+
+        <!-- Info Section -->
+        <div class="info-section">
+
+            <!-- Education & Skills -->
+            <div class="info-item">
+                <span class="info-icon">🎓</span>
+                <div class="info-text">
+                    A <strong>BCA 3rd year</strong> student with skills in:
+                    <div class="skills-badges">
+                        <span class="badge">Python</span>
+                        <span class="badge">Excel</span>
+                        <span class="badge">SQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Courses & Internship -->
+            <div class="info-item">
+                <span class="info-icon">📚</span>
+                <div class="info-text">
+                    Completed online courses from <strong>IIT Bombay</strong> and currently an <strong>intern at IIT Palakkad</strong>.
+                </div>
+            </div>
+
+            <!-- LinkedIn Presence -->
+            <div class="info-item">
+                <span class="info-icon">🌐</span>
+                <div class="info-text">
+                    Has a <strong>decent number of followers</strong> on LinkedIn, building a strong professional network.
+                </div>
+            </div>
+
+            <!-- Roles Looking For -->
+            <div class="info-item">
+                <span class="info-icon">🎯</span>
+                <div class="info-text">
+                    Looking for <strong>Data Analyst</strong> and <strong>Programmer</strong> roles.
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h2>📬 Contact Me</h2>
+            <div class="contact-details">
+                <div class="contact-card">
+                    <span class="contact-icon">📞</span>
+                    <span><strong>Phone:</strong> 123984</span>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-icon">💼</span>
+                    <span><strong>LinkedIn:</strong> Anupama-code-dev</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 Anupama V. All rights reserved.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
